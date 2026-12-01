@@ -1,0 +1,7 @@
+{
+  "package": "mime",
+  "functions": {
+    "guess_type": "manual/guess-type.html",
+    "parse_multipart": "manual/parse-multipart.html"
+  }
+}
